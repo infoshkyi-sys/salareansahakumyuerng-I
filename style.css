@@ -157,6 +157,7 @@ footer { background-color: var(--footer-bg); color: white; padding: 50px 50px 20
 }
 
 @media (max-width: 768px) {
+    /* ផ្នែក Header សម្រាប់ទូរស័ព្ទ */
     .main-header { padding: 15px 20px; position: relative; }
     .header-icons { display: none; } 
     .menu-toggle { display: flex; } 
@@ -171,7 +172,7 @@ footer { background-color: var(--footer-bg); color: white; padding: 50px 50px 20
     nav a { display: block; padding: 15px; border-radius: 0; }
     nav a:hover, nav a.active { background-color: #8b1c19; }
     
-    /* សម្រួល Dropdown លើ Mobile */
+    /* ផ្នែក Dropdown លើ Mobile */
     .dropdown-menu {
         position: static; background-color: rgba(0,0,0,0.1); box-shadow: none;
         opacity: 1; visibility: visible; transform: none; display: none;
@@ -179,16 +180,38 @@ footer { background-color: var(--footer-bg); color: white; padding: 50px 50px 20
     .dropdown:hover .dropdown-menu { display: flex; }
     .dropdown-menu a { padding-left: 40px; }
 
-    /* Hamburger Animation */
+    /* Animation ប៊ូតុង Hamburger */
     .menu-toggle.is-active .bar:nth-child(2) { opacity: 0; }
     .menu-toggle.is-active .bar:nth-child(1) { transform: translateY(8px) rotate(45deg); }
     .menu-toggle.is-active .bar:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
+    /* ==========================================
+       ការជួសជុល BANNER សម្រាប់ទូរស័ព្ទ (UPDATED)
+       ========================================== */
+    .banner { 
+        height: 45vh; /* បន្ថយកម្ពស់កុំឱ្យវាស៊ីអេក្រង់ពេក */
+        min-height: 250px; /* កម្ពស់អប្បបរមាទាបជាងមុន */
+    }
+    .slide {
+        object-position: center center; /* ធានាថារូបភាពចំកណ្តាលជានិច្ច */
+    }
+    .banner-text { 
+        padding: 20px 10px; 
+        width: 95%; /* ពង្រីកប្រអប់អក្សរឱ្យជិតពេញគែមទូរស័ព្ទ */
+    }
+    .banner-text h2 { 
+        font-size: 1.4rem; /* បង្រួមទំហំអក្សរចំណងជើង */
+        margin-bottom: 5px; 
+    }
+    .banner-text p { 
+        font-size: 0.9rem; /* បង្រួមទំហំអក្សរតូច */
+        line-height: 1.4; 
+    }
+    /* ========================================== */
+
+    /* ផ្នែកផ្សេងៗទៀត */
     .section-padding { padding: 50px 20px; }
-    .banner-text { padding: 20px; width: 90%; }
-    .banner-text h2 { font-size: 1.8rem; }
-    .banner-text p { font-size: 1rem; }
-    
     footer { padding: 40px 20px 20px; text-align: center; }
     .footer-grid { text-align: center; } 
+ 
 }
